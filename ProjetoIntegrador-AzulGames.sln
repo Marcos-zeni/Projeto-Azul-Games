@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjetoIntegrador-AzulGames", "ProjetoIntegrador-AzulGames\ProjetoIntegrador-AzulGames.csproj", "{FBC7DAB4-1492-4C5B-B1B2-49A33A898A56}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Azul Games", "Azul Games\Azul Games.vdproj", "{1E2CB2C3-31CE-3566-B34A-3EB70315A3FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBC7DAB4-1492-4C5B-B1B2-49A33A898A56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBC7DAB4-1492-4C5B-B1B2-49A33A898A56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBC7DAB4-1492-4C5B-B1B2-49A33A898A56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBC7DAB4-1492-4C5B-B1B2-49A33A898A56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E2CB2C3-31CE-3566-B34A-3EB70315A3FB}.Debug|Any CPU.ActiveCfg = Debug
+		{1E2CB2C3-31CE-3566-B34A-3EB70315A3FB}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {737C7044-E466-416E-9CEF-3915AF6C0619}
+	EndGlobalSection
+EndGlobal
